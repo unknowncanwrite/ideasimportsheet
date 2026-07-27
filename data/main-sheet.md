@@ -1,0 +1,135 @@
+| SNO | GREEN = RECEIVED BL Number/ Booking | Container |  | Import Date | LIGHT RED = REACHED ON PORT Agent Name | Freight Forwarder | Shipping Line | ETA | YELLOW = NEAR TO REACHING PORT Location | Commodity | Consignee | Invoice | Weight LBS | QTY | NON HIGHLIGHTED = IN TRANSIT Invoice Price with freight | Invoice Amount | BL | Remarks |  |  |  |  |
+| 3 | PGSM 2030034364-01 | MEDU7441844 |  | 30-12-2025 | PROGRESSIVE | AWN |  |  | Ash Blue IMR |  | IDEAS | WR-1314 | 40,050.00 |  | $0.320 | $12,816.00 | SEND | NOC SUBMITTED |  |  |  |  |
+| 4 | 20819NYKPQA | ECMU5447658 |  | 30-12-2025 | PROGRESSIVE | WORLDWIDE |  |  | Light Cyan IMR |  | IDEAS | WR-1354 | 39,878.00 |  | $0.259 | $10,328.40 | SEND | NOC SUBMITTED |  |  |  |  |
+| 1 | PGSM 2030034537-01 | CSLU6045598 |  | 01-01-2026 | J HABIB | AWN |  |  | Dark Red IMR |  | IDEAS | WR-1344 | 41,460.00 |  | $0.188 | $7,794.48 | SEND | NOC SUBMITTED |  |  |  |  |
+| 2 | PGSM2030034947-01 | OOCU9570108 |  | 05-01-2026 | J HABIB | AWN |  |  | Water Pink IMR |  | IDEAS | WR-1362 | 43,925.00 |  | $0.231 | $10,146.68 | SEND | NOC SUBMITTED |  |  |  |  |
+| 7 | PGSM 2030034810-01 | TIIU4833627 |  | 12-01-2026 | PROGRESSIVE | AWN |  | 01-04-2026 | Ash Blue IMR |  | IDEAS | WR-1342 | 42,000.00 |  | $0.306 | $12,852.00 | SEND | NOC SUBMITTED |  |  |  |  |
+| 8 | PGSM 2030033714-01 | MSMU4149220 |  | 13-01-2026 | PROGRESSIVE | AWN |  | 01-04-2026 | Light Orange IMR |  | IDEAS | WR-1292 | 41,120.00 |  | $0.269 | $11,061.28 | SEND | NOC SUBMITTED |  |  |  |  |
+| 12 | VALUSA-2504/2 | MAGU5468318 |  | 14-01-2026 | PROGRESSIVE | VALUE |  |  | Mid Night Pink |  | IDEAS | WR-1380 | 40,952.00 |  | $0.280 | $11,466.56 | SEND | NOC SUBMITTED |  |  |  |  |
+| 33 | 2766140920 | OOCU8035452 |  | 16-01-2026 |  | AWN SHIPPING | OOCL |  | Coral Peach |  | IDEAS | INV/2025/00719 | 43,913.00 |  | $0.471 | $20,683.02 | SEND |  |  |  |  |  |
+| 11 | PGSM 2030033542-01 | MSBU6636034 |  | 19-01-2026 | J HABIB | AWN |  |  | Royal Blue (B) IMR |  | IDEAS | WR-1290 | 37,646.00 |  | $0.372 | $14,004.31 | SEND |  |  |  |  |  |
+| 34 | NAM8094338 | CMAU7849479 |  | 19-01-2026 |  | AWN SHIPPING | CMA |  | Coral Peach |  | IDEAS | INV/2025/00720 | 43,549.00 |  | $0.481 | $20,947.07 | SEND |  |  |  |  |  |
+| 9 | PGSM 2030033543-01 | MSNU9655966 |  | 21-01-2026 | J HABIB | AWN |  |  | Royal Blue (B) IMR |  | IDEAS | WR-1323 | 38,330.00 |  | $0.328 | $12,572.24 | SEND |  |  |  |  |  |
+| 10 | PGSM 2030033543-01 | MSCU7701781 |  | 21-01-2026 | J HABIB | AWN |  |  | Royal Blue (B) IMR |  | IDEAS | WR-1330 | 38,948.00 |  | $0.298 | $11,606.50 | SEND |  |  |  |  |  |
+| 17 | VALUSA-2561/25 | GAOU7714799 |  | 22-01-2026 | PROGRESSIVE | VALUE |  |  | WATER PINK IMR |  | IDEAS | WR-1399 | 42,685.00 |  | $0.249 | $10,628.57 | SEND |  |  |  |  |  |
+| 15 | VALUSA-2541/25 | CMAU3768661 |  | 23-01-2026 | PROGRESSIVE | VALUE |  |  | Mid Night Pink |  | IDEAS | WR-1396 | 40,852.00 |  | $0.281 | $11,479.41 | SEND |  |  |  |  |  |
+| 16 | VALUSA-2541/25 | TCNU1242792 |  | 23-01-2026 | PROGRESSIVE | VALUE |  |  | Phantom Black IMR |  | IDEAS | WR-1397 | 41,034.00 |  | $0.240 | $9,848.16 | SEND |  |  |  |  |  |
+| 35 | 2766410823 | CSNU7941657 |  | 27-01-2026 |  | AWN SHIPPING | OOCL |  | Coral Peach |  | IDEAS | INV/2025/00753 | 42,944.00 |  | $0.473 | $20,312.51 | SEND |  |  |  |  |  |
+| 36 | 2766410825 | FFAU1779963 |  | 27-01-2026 |  | AWN SHIPPING | OOCL |  | Coral Peach |  | IDEAS | INV/2025/00754 | 42,222.00 |  | $0.474 | $20,013.23 | SEND |  |  |  |  |  |
+| 14 | 21000OAKKHI | EGHU8248634 |  | 29-01-2026 | PROGRESSIVE | WORLDWIDE | EVERGREEN |  | LIGHT ORANGE IMR |  | IDEAS | WR-1395 | 44,160.00 |  | $0.256 | $11,304.96 | SEND | NOC SUBMITTED |  |  |  |  |
+| 18 |  | TRHU7379169 |  | 30-01-2026 | PROGRESSIVE | UAL | Evergreen |  | Grey (A) Pre |  | IDEAS | INV/2025/00836 | 38,862.00 |  | $0.221 | $8,588.50 | SEND | NOC SUBMITTED |  |  |  |  |
+| 13 | 20998OAKKHI | TIIU5428357 |  | 03-02-2026 | J HABIB | WORLDWIDE | EVERGREEN |  | LIGHT ORANGE IMR |  | IDEAS | WR-1394 | 42,680.00 |  | $0.259 | $11,054.12 | SEND | NOC SUBMITTED |  |  |  |  |
+| 5 | PGSM 2030034935-01 | MSDU8286420 |  | 04-02-2026 | J HABIB | AWN |  |  | Dark Grey IMR |  | IDEAS | WR-1329 | 46,969.00 |  | $0.231 | $10,849.84 | SEND | NOC SUBMITTED |  |  |  |  |
+| 6 | PGSM2030035051-01 | MSMU7253178 |  | 04-02-2026 | J HABIB | AWN |  |  | ROYAL BLUE IMR |  | IDEAS | WR-1377 | 36,081.00 |  | $0.327 | $11,798.49 | SEND | NOC SUBMITTED |  |  |  |  |
+| 37 | EBKG14872773 | CAIU9385796 |  | 07-02-2026 | PROGRESSIVE | AWN SHIPPING | MSC |  | Coral Peach |  | IDEAS | INV/2025/00739 | 42,930.00 |  | $0.474 | $20,348.82 | SEND |  |  |  |  |  |
+| 38 | EBKG14872773 | MSNU7447500 |  | 07-02-2026 | PROGRESSIVE | AWN SHIPPING | MSC |  | Coral Peach |  | IDEAS | INV/2025/00783 | 43,116.00 |  | $0.474 | $20,436.98 | SEND |  |  |  |  |  |
+| 21 | RICFKK233900 | FFAU1448688 |  | 10-02-2026 | PROGRESSIVE | UAL | One Ocean | 06-02-2026 | DARK GREY (IMR) |  | IDEAS | INV/2025/00829 | 47,054.00 |  | $0.219 | $10,304.83 | SEND |  |  |  |  |  |
+| 19 | RICFKK389701 | FFAU6636728 |  | 13-02-2026 | PROGRESSIVE | UAL | One |  | GREY (A) PRE (IMR) |  | IDEAS | INV/2026/00044 | 40,480.00 |  | $0.221 | $8,946.08 | SEND |  |  |  |  |  |
+| 20 | RICFKK389702 | NYKU4751061 |  | 14-02-2026 | PROGRESSIVE | UAL | One |  | PARROT GREEN (O) (IMR) |  | IDEAS | INV/2026/00045 | 43,541.00 |  | $0.224 | $9,753.18 | SEND |  |  |  |  |  |
+| 23 | NAM8151497 | TGCU0067831 |  | 18-02-2026 | PROGRESSIVE | Value | CMA | 11-02-2026 | Phantom Black |  | IDEAS | INV/2026/00054 | 38,120.00 |  | $0.246 | $9,377.52 | SEND |  |  |  |  |  |
+| 25 | NAM8130451 | CMAU8474229 |  | 24-02-2026 | PROGRESSIVE | Value | CMA |  | Phantom Black |  | IDEAS | INV/2026/00052 | 41,648.00 |  | $0.240 | $9,995.52 | SEND |  |  |  |  |  |
+| 24 | 74893045 | FANU3715616 |  | 27-02-2026 | J HABIB | Value | HAPAG |  | Ash Blue |  | IDEAS | INV/2026/00055 | 39,308.00 |  | $0.311 | $12,224.79 | SEND |  |  |  |  |  |
+| 29 | RICFPR097800 | TCNU6142667 |  | 28-02-2026 | PROGRESSIVE | UAL | One |  | DARK GREY (IMR) |  | IDEAS | INV/2026/00048 | 46,448.00 |  | $0.220 | $10,218.56 | SEND |  |  |  |  |  |
+| 39 | 500446571 | EGHU9172359 |  | 06-03-2026 | J HABIB | WORLDWIDE | Evergreen | 03-02-2026 | Coral Peach |  | IDEAS | INV/2025/00740 | 42,872.00 |  | $0.474 | $20,321.33 | SEND |  |  |  |  |  |
+| 30 | 6437473623 | DFSU7259698 |  | 3/25/2026 | PROGRESSIVE | UAL | COSCO | 03-11-2026 | PARROT GREEN (O) (IMR) |  | IDEAS | INV/2026/00049 | 43,059.00 |  | $0.228 | $9,817.45 | SEND |  |  |  |  |  |
+| 40 | 500500601 | TGBU6309625 |  | 26-03-2026 | J HABIB | WORLDWIDE | Evergreen |  | Sky Blue (XC) |  | IDEAS | INV/2025/00751 | 42,750.00 |  | $0.288 | $12,312.00 | SEND |  |  |  |  |  |
+| 31 | NAM8093743 | SEKU4536715 |  | 26-03-2026 | PROGRESSIVE | UAL | CMA |  | PARROT GREEN (O) (IMR) |  | IDEAS | INV/2026/00050 | 41,352.00 |  | $0.233 | $9,635.02 | SEND |  |  |  |  |  |
+| 28 | 500501932 | FFAU5116059 |  | 27-03-2026 | J HABIB | UAL | Evergreen |  | LIGHT ORANGE (IMR) |  | IDEAS | INV/2026/00051 | 45,540.00 |  | $0.260 | $11,840.40 | SEND |  |  |  |  |  |
+| 26 | 61713188 | FANU1218014 |  | 31-03-2026 | J HABIB | Value | HAPAG |  | Ash Blue |  | IDEAS | INV/2026/00053 | 39,737.00 |  | $0.307 | $12,199.26 | SEND |  |  |  |  |  |
+| 22 | 500489911 | EGSU1349971 |  | 03-04-2026 | PROGRESSIVE | UAL | Evergreen |  | Grey (B) Pre |  | IDEAS | INV/2026/00046 | 40,598.00 |  | $0.220 | $8,931.56 | SEND |  |  |  |  |  |
+| 27 | 500488661 | TGBU8031430 |  | 04-04-2026 | PROGRESSIVE | UAL | Evergreen |  | LIGHT ORANGE (IMR) |  | IDEAS | INV/2026/00047 | 44,980.00 |  | $0.256 | $11,514.88 | SEND |  |  |  |  |  |
+| 32 |  | TEMU7476144 |  | 25-04-2026 | J HABIB | UAL | One Line |  | DARK GREY |  |  | INV/2026/00242 | 44,592.00 |  | $0.225 | $10,033.20 | SEND |  |  |  |  |  |
+| 43 | EBKG16107363 | MSMU6481110 |  | 30-04-2026 | PROGRESSIVE | WORLDWIDE | MSC | 28-04-2026 | Light Cyan |  | IDEAS | INV/2026/00173 | 39,060.00 | 32.00 | $0.245 | $9,569.70 | SEND |  |  |  |  |  |
+| 42 | EBKG16107361 | TRHU8660118 |  | 02-05-2026 | J HABIB | WORLDWIDE | MSC | 28-04-2026 | Light Cyan(V) |  | IDEAS | INV/2026/00193 | 34,650.00 | 30.00 | $0.267 | $9,251.55 | SEND |  |  |  |  |  |
+| 44 | NAM8310705 | UETU6813735 |  | 02-05-2026 | J HABIB | WORLDWIDE | CMA | 29-04-2026 | DARK YELLOW (IMR) |  | IDEAS | INV/2026/00093 | 41,836.00 | 43.00 | $0.267 | $11,170.21 | SEND |  |  |  |  |  |
+| 41 | 500502023 | EITU9567241 |  | 06-05-2026 | PROGRESSIVE | WORLDWIDE | Evergreen | 25-04-2026 | LIGHT ORANGE (IMR) |  | IDEAS | INV/2026/00096 | 44,980.00 | 50.00 | $0.255 | $11,469.90 | SEND |  |  |  |  |  |
+| 45 | EBKG15936087 | MSMU7373281 |  | 11-05-2026 | J HABIB | VALUE | MSC | 05-04-2026 | DARK YELLOW (IMR) |  | IDEAS | INV/2026/00125 | 42,026.00 | 44.00 | $0.274 | $11,515.12 | SEND |  |  |  |  |  |
+| 51 | 33051195 | TCLU8343473 |  | 11-05-2026 | J HABIB | VALUE | HAPAG | 04-05-2026 | Ash Blue |  | IDEAS | INV/2026/00118 | 37,767.00 | 38.00 | $0.298 | $11,254.57 | SEND |  |  |  |  |  |
+| 50 | 15857603 | FANU3002214 |  | 12-05-2026 | J HABIB | VALUE | HAPAG | 21-05-2026 | Warm Orange |  | IDEAS | INV/2026/00120 | 41,404.00 | 40.00 | $0.294 | $12,172.78 | SEND |  |  |  |  |  |
+| 54 | 6444716790 | OOCU7207562 |  | 15-05-2026 | PROGRESSIVE | WORLDWIDE | COSCO | 11-05-2026 | LIGHT ORANGE (IMR) |  | IDEAS | INV/2026/00153 | 38,860.00 | 50.00 | $0.262 | $10,181.32 | SEND | NOC SUBMITTED |  |  |  |  |
+| 52 | 30915484 | HAMU3982210 |  | 18-05-2026 | J HABIB | VALUE | HAPAG | 11-05-2026 | DARK YELLOW (IMR) |  | IDEAS | INV/2026/00205 | 41,663.00 | 43.00 | $0.273 | $11,374.00 | SEND | NOC SUBMITTED |  |  |  |  |
+| 53 | 90147279 | BSIU8293962 |  | 18-05-2026 | J HABIB | VALUE | HAPAG | 11-05-2026 | Ash Blue |  | IDEAS | INV/2026/00181 | 39,500.00 | 38.00 | $0.298 | $11,771.00 | SEND | NOC SUBMITTED |  |  |  |  |
+| 57 | RICG87325900 | TCLU1547691 |  | 20-05-2026 | PROGRESSIVE | WORLDWIDE | One Ocean | 16-05-2026 | SKY BLUE (B) (GRADE B BALES) |  | IDEAS | INV/2026/00191 | 41,720.00 | 45.00 | $0.136 | $5,673.92 | SEND | NOC SUBMITTED |  |  |  |  |
+| 62 | NAM8093769 | CMAU6334360 |  | 21-05-2026 | J HABIB | WORLDWIDE | COSCO | 12-05-2026 | Grey (B) Pre |  | IDEAS | INV/2026/00114 | 38463 | 40 | $0.22 | $8,615.71 | SEND | NOC SUBMITTED |  |  |  |  |
+| 58 | 93228143 | HAMU1913190 |  | 23-05-2026 | J HABIB | VALUE | HAPAG | 20-05-2026 | Ash Blue |  | IDEAS | INV/2026/00206 | 38,467.00 | 40.00 | $0.301 | $11,578.57 | SEND |  |  |  |  |  |
+| 55 | RICG87325901 | TCLU8324278 |  | 02-06-2026 | PROGRESSIVE | WORLDWIDE | One Ocean | 25-05-2026 | SKY BLUE (B) (GRADE B BALES) |  | IDEAS | INV/2026/00142 | 40,950.00 | 45.00 | $0.139 | $5,692.05 | SEND | NOC SUBMITTED |  |  |  |  |
+| 64 | 6449097990 | OOCU6888097 |  | 02-06-2026 | PROGRESSIVE | WORLDWIDE | Cosco | 26-05-2026 | Light Cyan |  | IDEAS | INV/2026/00230 | 43926 | 40 | $0.24 | $10,586.17 | SEND | NOC SUBMITTED |  |  |  |  |
+| 72 | RICGA5031800 | ONEU5521749 |  | 03-06-2026 | PROGRESSIVE | WORLDWIDE | One Ocean | 30-05-2025 | SKY BLUE (B) (GRADE B BALES) |  | IDEAS | INV/2026/00196 | 40950 |  | $0.14 | $5,651.10 | SEND |  |  |  |  |  |
+| 49 | 6439831520 | TEMU7244431 |  | 03-06-2026 | PROGRESSIVE | WORLDWIDE | COSCO | 28-05-2026 | YELLOW (IMR) |  | IDEAS | INV/2026/00115 | 39,540.00 | 32.00 | $0.246 | $9,726.84 | SEND | NOC SUBMITTED |  |  |  |  |
+| 71 | RICG44298400 | ONEU5212903 |  | 04-06-2026 | PROGRESSIVE | WORLDWIDE | One Ocean | 30-05-2025 | DARK GREY (IMR) |  | IDEAS | INV/2026/00152 | 43424 | 42 | $0.22 | $9,379.58 | SEND |  |  |  |  |  |
+| 73 | RICG90228500 | NYKU4990240 |  | 04-06-2026 | PROGRESSIVE | WORLDWIDE | Cosco | 30-05-2025 | DARK GREY (IMR) |  | IDEAS | INV/2026/00226 | 43000 | 42 | $0.23 | $9,675.00 | SEND |  |  |  |  |  |
+| 56 | RICG22148801 | ONEU0435904 |  | 04-06-2026 | J HABIB | WORLDWIDE | One Ocean | 25-05-2026 | DARK GREY (IMR) |  | IDEAS | INV/2026/00141 | 43,315.00 | 42.00 | $0.218 | $9,442.67 | SEND | NOC SUBMITTED |  |  |  |  |
+| 48 | 6439831390 | CSNU7385985 |  | 04-06-2026 | J HABIB | WORLDWIDE | COSCO | 28-05-2026 | PARROT GREEN (O) (IMR) |  | IDEAS | INV/2026/00112 | 42,620.00 | 44.00 | $0.228 | $9,717.36 | SEND | NOC SUBMITTED |  |  |  |  |
+| 46 | 6439831240 | BSIU9566700 |  | 06-06-2026 | J HABIB | WORLDWIDE | Evegreen | 02-06-2026 | Grey (B) Pre |  | IDEAS | INV/2026/00135 | 37,837.00 | 40.00 | $0.238 | $9,005.21 | SEND |  |  |  |  |  |
+| 76 | 6445568010 | CSNU7494651 |  | 09-06-2026 | J HABIB | WORLDWIDE | Cosco | 02-06-2026 | LIGHT ORANGE (IMR) |  | IDEAS | INV/2026/00202 | 41580 | 50 | $0.26 | $10,644.48 | SEND | NOC SUBMITTED |  |  |  |  |
+| 77 | 6445567940 | CSGU6261790 |  | 09-06-2026 | J HABIB | WORLDWIDE | Evergreen | 02-06-2026 | LIGHT ORANGE (IMR) |  | IDEAS | INV/2026/00164 | 41140 | 50 | $0.26 | $10,655.26 | SEND | NOC SUBMITTED |  |  |  |  |
+| 60 | 22652816 | GCXU5163003 |  | 10-06-2026 | J HABIB | VALUE | MSC | 04-06-2026 | GREEN (IMR) |  | IDEAS | INV/2026/00221 | 44,500.00 | 39.00 | $0.294 | $13,083.00 | SEND |  |  |  |  |  |
+| 59 | 22529174 | UACU5768961 |  | 10-06-2026 | PROGRESSIVE | VALUE | HAPAG | 04-06-2026 | GREEN (IMR) |  | IDEAS | INV/2026/00213 | 44,500.00 | 37.00 | $0.296 | $13,172.00 | SEND | NOC SUBMITTED |  |  |  |  |
+| 63 | NAM8282236 | BMOU5419455 |  | 06-12-2026 | J HABIB | WORLDWIDE | CMA | 03-06-2026 | PARROT GREEN (O) (IMR) |  | IDEAS | INV/2026/00224 | 42416 | 44 | $0.23 | $9,713.26 | SEND |  |  |  |  |  |
+| 81 | 6445650720 | OOCU9289699 |  | 06-12-2026 | PROGRESSIVE | WORLDWIDE | Cosco | 06-06-2026 | Red |  | IDEAS | INV/2026/00235 | 38777 | 38 | $0.27 | $10,392.24 | SEND | NOC SUBMITTED |  |  |  |  |
+| 79 | 6445650700 | UETU5193692 |  | 06-12-2026 | PROGRESSIVE | WORLDWIDE | Cosco | 06-06-2026 | Red |  | IDEAS | INV/2026/00233 | 39426 | 38 | $0.27 | $10,684.45 | SEND | NOC SUBMITTED |  |  |  |  |
+| 85 |  | FANU1000296 |  | 15-06-2026 | PROGRESSIVE | VALUE | HAPAG |  | ASH BLUE |  |  | INV/2026/00341 | 35,535.00 |  | $0.326 | $11,584.41 |  | NOC SUBMITTED |  |  |  |  |
+| 78 | 6445650710 | CSNU6118080 |  | 17-06-2026 | J HABIB | WORLDWIDE | Cosco | 09-06-2026 | Red |  | IDEAS | INV/2026/00234 | 41116 | 38 | $0.26 | $10,813.51 | SEND |  |  |  |  |  |
+| 74 | NAM8282127 | TLLU8956128 |  | 18-06-2026 | PROGRESSIVE | WORLDWIDE | CMA | 05-06-2026 | PARROT GREEN (O) (IMR) |  | IDEAS | INV/2026/00140 | 42277 | 44 | $0.23 | $9,681.43 | SEND |  |  |  |  |  |
+| 80 | 6445650680 | CSNU6548497 |  | 18-06-2026 | J HABIB | WORLDWIDE | Cosco | 06-06-2026 | Red |  | IDEAS | INV/2026/00232 | 41160 | 38 | $0.27 | $11,030.88 | SEND |  |  |  |  |  |
+| 65 | 400600126622 | EMCU8499552 |  | 18-06-2026 | PROGRESSIVE | WORLDWIDE | Evergreen | 12-06-2026 | LIGHT ORANGE (IMR) |  | IDEAS | INV/2026/00227 | 40380 | 50 | $0.26 | $10,337.28 | SEND |  |  |  |  |  |
+| 70 | 400600073277 | EITU9170470 |  | 23-06-2026 | J HABIB | WORLDWIDE | Evergreen | 13-06-2026 | Marcos |  | IDEAS | INV/2026/00195 | 36224 | 35 | $0.27 | $9,635.58 | SEND | NOC SUBMITTED |  |  |  |  |
+| 69 | 400600073285 | EGSU9483396 |  | 23-06-2026 | J HABIB | WORLDWIDE | Evergreen | 13-06-2026 | Marcos |  | IDEAS | INV/2026/00194 | 36081 | 35 | 0.266 | $9,597.55 | SEND | NOC SUBMITTED |  |  |  |  |
+| 67 | 400600073251 | EGSU1427837 |  | 23-06-2026 | J HABIB | WORLDWIDE | Evergreen | 13-06-2026 | Light Purple (IMR) |  | IDEAS | INV/2026/00201 | 42000 | 39 | $0.12 | $5,166.00 | SEND | NOC SUBMITTED |  |  |  |  |
+| 66 | 400600073293 | EGHU8278156 |  | 23-06-2026 | J HABIB | WORLDWIDE | Evergreen | 13-06-2026 | Light Purple (IMR) |  | IDEAS | INV/2026/00199 | 44700 | 40 | $0.12 | $5,319.30 | SEND | NOC SUBMITTED |  |  |  |  |
+| 68 | 400600073269 | BEAU5072401 |  | 24-06-2026 | J HABIB | WORLDWIDE | Evergreen | 13-06-2026 | Light Purple (IMR) |  | IDEAS | INV/2026/00200 | 43800 | 36 | $0.12 | $5,256.00 | SEND | NOC SUBMITTED |  |  |  |  |
+|  | EBKG16192184 | MSDU6802678 |  | 07-02-2026 | FIBER |  | MSC | 26-06-2026 | Royal Blue IMR |  | IDEAS | INV/2026/00346 | 41,814.00 |  | $0.296 | $12,376.94 | SEND |  |  |  |  |  |
+|  | EBKG16192184 | TCNU7278811 |  | 07-02-2026 | FIBER |  | MSC | 26-06-2026 | Royal Blue IMR |  | IDEAS | INV/2026/00345 | 41,373.00 |  | $0.297 | $12,287.78 | SEND |  |  |  |  |  |
+| 61 | 6446077540 | TGBU8646899 |  | 07-03-2026 | FIBER | WORLDWIDE | CMA | 25-06-2026 | Grey (A) Pre |  | IDEAS | INV/2026/00228 | 38007 | 33 | $0.22 | $8,361.54 | SEND |  |  |  |  |  |
+| 82 | 400600126885 | TXGU5741540 |  | 07-03-2026 | FIBER | WORLDWIDE | Evergreen | 30-06-2026 | LIGHT ORANGE (IMR) |  | IDEAS | INV/2026/00264 | 43700 | 50.00 | $0.249 | $10,881.30 | SEND |  |  |  |  |  |
+| 75 | 400600126745 | EISU8571325 |  | 07-07-2026 | J HABIB | WORLDWIDE | Cosco | 30-06-2026 | LIGHT ORANGE (IMR) |  | IDEAS | INV/2026/00239 | 41880 | 50 | $0.25 | $10,595.64 | SEND |  |  |  |  |  |
+| 47 | 6445650370 | RFCU5058968 |  | 07-07-2026 | FIBER | WORLDWIDE | Cosco | 02-07-2026 | Red |  | IDEAS | INV/2026/00149 | 42,890.00 | 38.00 | $0.258 | $11,065.62 | SEND |  |  |  |  |  |
+| 88 | VALUSA--1534/26 | UACU5343421 |  | 07-09-2026 | J HABIB | VALUE | HAPAG | 02-07-2026 | Ash Blue |  | IDEAS | INV/2026/00411 | 37412 | 40 | 0.296 | 11074.25 | SEND |  |  |  |  |  |
+|  | 22493LNGKHI | OOLU9860660 |  | 07-13-2026 | GHAZI |  | COSCO | 02-07-2026 | SHOES GALORD CROKERY |  | IDEAS | INV/2026/00157 | 20,000.00 |  | $0.254 | $5,080.00 | SEND | SATURDAY IMPORT PLAN |  | Sky Blue (S)(MENTIONED ON INVOICE |  |  |
+| 90 | EBKG16323139 | CAIU7511869 |  | 07-15-2026 | J HABIB | AWN SHIPPING | MSC | 14-07-2026 | Royal Blue IMR |  | IDEAS | INV/2026/00342 | 40710 | 38 | 0.288 | 11724.48 | SEND |  |  |  |  |  |
+| 91 | EBKG16323139 | SEGU4729279 |  | 07-16-2026 | J HABIB | AWN SHIPPING | MSC | 14-07-2026 | Royal Blue IMR |  | IDEAS | INV/2026/00344 | 44240 | 38 | 0.275 | 12166 | SEND |  |  |  |  |  |
+| 92 | EBKG16323139 | MSNU5355894 |  | 07-16-2026 | J HABIB | AWN SHIPPING | MSC | 14-07-2026 | Royal Blue IMR |  | IDEAS | INV/2026/00343 | 42035 | 38 | 0.293 | 12316.26 | SEND |  |  |  |  |  |
+|  | VALUSA-1620/26 | HLBU1653072 |  | 07-16-2026 |  | VALUE |  | 14-07-2026 | WATER PINK |  | DIV FROM RAL |  | 43,030.00 |  | $0.256 | $11,036.30 |  |  |  |  |  |  |
+|  | OEH-2502410 | MSMU6785710 |  | 07-22-2026 |  | AWN |  | 14-07-2026 | BRIGHT GREEN |  | DIV FROM RAL |  | 43,701.00 |  | $0.156 | $6,820.10 |  |  |  |  |  |  |
+|  | PGSM 2030043693-01 | MSMU6877694 |  | 07-22-2026 |  | VALUE |  | 14-07-2026 | PHANTOM BLACK |  | DIV FROM RAL |  | 41,957.00 |  | $0.246 | $10,341.40 |  |  |  |  |  |  |
+|  | OEH-2502410 | MSMU5389210 |  | 07-22-2026 |  | AWN |  | 14-07-2026 | BRIGHT GREEN |  | DIV FROM RAL |  | 44,182.00 |  | $0.155 | $6,868.20 |  |  |  |  |  |  |
+|  | OEH-2502410 | TRHU7637601 |  | 07-22-2026 |  | AWN |  | 14-07-2026 | BRIGHT GREEN |  | DIV FROM RAL |  | 45,055.00 |  | $0.154 | $6,955.50 |  |  |  |  |  |  |
+| 84 | EBKG16463028 | MSMU5927471 |  | 07-22-2026 | J HABIB |  | MSC | 19-07-2026 | Royal Blue IMR |  | IDEAS | INV/2026/00306 | 42,255.00 |  | $0.276 | $11,662.38 | SEND |  |  |  |  |  |
+|  | PGSM2030044140-01 | BMOU4723252 |  | 07-23-2026 |  | AWN |  | 14-07-2026 | WATER PINK |  | DIV FROM RAL |  | 43,875.00 |  | $0.260 | $11,413.75 |  |  |  |  |  |  |
+|  | PGSM 2030043150-01 | MSBU6789331 |  | 07-23-2026 |  | AWN |  | 14-07-2026 | PEARL WHITE |  | DIV FROM RAL |  | 39,720.00 |  | $0.288 | $11,438.40 |  |  |  |  |  |  |
+|  | PGSM 2030043149-01 | FCIU8969915 |  | 07-23-2026 |  | AWN |  | 14-07-2026 | PEARL WHITE |  | DIV FROM RAL |  | 40,267.00 |  | $0.289 | $11,633.74 |  |  |  |  |  |  |
+|  | EBKG16307835 | MSNU5719527 |  | 07-25-2026 |  | AWN SHIPPING | MSC | 19-07-2026 | Ash Blue |  | DIV FROM RAL | INV/2026/00379 | 37,005.00 |  | $0.324 | $11,989.62 |  | INVOICE FROM RAL |  |  |  |  |
+|  | PGSM 2030043237-01 | MSMU7994859 |  | 07-25-2026 |  | AWN |  | 26-07-2026 | WATER PINK |  | DIV FROM RAL |  | 39,732.00 |  | $0.278 | $11,043.72 |  |  |  |  |  |  |
+| 87 | 400600172500 | EITU1803192 |  |  | J HABIB | WORLDWIDE | EVERGREEN | 23-07-2026 | LIGHT ORANGE (IMR) |  |  | INV/2026/00359 | 44320 |  | 0.255 | 11301.6 | SEND |  |  |  |  |  |
+| 89 | VALUSA-1751/26 | MSDU8352630 |  |  | J HABIB | VALUE | MSC | 29-07-2026 | LIGHT ORANGE (IMR) |  | IDEAS | INV/2026/00452 | 43420 | 50 |  |  | SEND |  | INVOICE NOT FOUND |  |  |  |
+|  | OEH-2502549 | MSNU5773934 |  |  |  | AWN |  | 29-07-2026 | GLITER BLUE |  | DIV FROM RAL |  | 50,330.00 |  | $0.244 | $12,256.10 |  |  |  |  |  |  |
+| 96 | EBKG16463040 | MSMU7603682 |  |  | J HABIB | AWN SHIPPING | MSC | 29-07-2026 | Royal Blue IMR |  | IDEAS | INV/2026/00348 | 43798 | 38 | 0.273 | 11956.85 | SEND |  |  |  |  |  |
+|  | 48018821 | FANU3137816 |  |  |  |  |  | 04-08-2026 | SPARKING GREEN (S) |  | IDEAS | INV/2026/00453 | 28,216.00 |  | $0.490 | $19,825.84 |  | BL NOT REC | INVOICE NOT FOUND |  |  |  |
+|  | EGLV400600215012 | EMCU8792787 |  |  | J HABIB | UAL | Evergreen | 06-08-2026 | Light Orange |  | DIV FROM RAL |  |  |  |  |  |  |  |  |  |  |  |
+|  | EGLV400600224038 | EGHU9572150 |  |  | J HABIB | UAL | Evergreen | 06-08-2026 | Light Orange |  | DIV FROM RAL |  |  |  |  |  |  |  |  |  |  |  |
+| 94 | 400600231158 | EMCU1587604 |  |  | J HABIB | WORLDWIDE | EVERGREEN | 09-08-2026 | Light Cyan |  | IDEAS | INV/2026/00402 | 44308 | 40 | 0.261 | 11564.39 | SEND |  |  |  |  |  |
+|  | EBKG16589468 | MSDU6252123 |  |  | FIBER |  | MSC | 12-08-2026 | Dark Purple (S) |  |  | INV/2026/00360 | 26,253.00 |  | $0.541 | $14,202.87 | SEND | NO ETA |  |  |  |  |
+| 95 | VALUSA-1901/26 | MSNU9713260 |  |  | J HABIB | VALUE | MSC | 15-08-2026 | Grey (A) Pre |  |  | INV/2026/00355 | 41238 |  | 0.213 | 8783.69 | SEND |  |  |  |  |  |
+|  | 6448059270 | TIIU7571897 |  |  | FIBER | UAL | Cosco | 16-08-2026 | Grey (A) Pre IMR |  | DIV FROM RAL |  |  |  |  |  |  |  |  |  |  |  |
+|  | 6447328950 | CSNU7326658 |  |  | FIBER | UAL | Cosco | 16-08-2026 | Light Orange |  | DIV FROM RAL |  |  |  |  |  |  |  |  |  |  |  |
+|  | 6448059250 | OOCU6176410 |  |  | FIBER | UAL | Cosco | 16-08-2026 | Grey (A) Pre IMR |  | DIV FROM RAL |  |  |  |  |  |  |  |  |  |  |  |
+| 93 | 400600231140 | EITU1481347 |  |  | J HABIB | WORLDWIDE | EVERGREEN | 17-08-2026 | Light Cyan |  | IDEAS | INV/2026/00361 | 44608 |  | 0.241 | 10750.53 | SEND |  |  |  |  |  |
+|  |  | CAIU4473620 |  |  | FIBER |  | MSC | 17-08-2026 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | FFAU1234900 |  |  |  |  |  | 20-08-2026 |  |  |  |  |  |  |  |  |  | BL NOT REC | INVOICE NOT FOUND |  |  |  |
+|  |  | EGSU1167832 |  |  |  |  |  | 22-08-2026 |  |  |  |  |  |  |  |  |  | BL NOT REC | INVOICE NOT FOUND |  |  |  |
+|  | 6450338270 | OOCU7437605 |  |  | FIBER | UAL | Cosco | 23-08-2026 | Light Orange |  | DIV FROM RAL |  |  |  |  |  |  |  |  |  |  |  |
+|  | 6501043240 | CSNU7000450 |  |  | FIBER | UAL | Cosco | 23-08-2026 | Grey (A) Pre IMR |  | DIV FROM RAL |  |  |  |  |  |  |  |  |  |  |  |
+|  | EBKG17074145 | MSMU6943672 |  |  | FIBER | AWN | MSC | 25-08-2026 | Royal Blue IMR |  | DIV FROM RAL |  |  |  |  |  |  |  |  |  |  |  |
+|  | EBKG16827758 | MSMU5652369 |  |  |  | AWN | MSC | 25-08-2026 | Royal Blue IMR |  | DIV FROM RAL |  |  |  |  |  |  |  |  |  |  |  |
+|  | EBKG16827758 | MSNU7989922 |  |  |  | AWN | MSC | 25-08-2026 | Royal Blue IMR |  | DIV FROM RAL |  |  |  |  |  |  |  |  |  |  |  |
+|  | 34719657 | HAMU3310977 |  |  | FIBER | Value | Hapag | 01-09-2026 | Green |  | DIV FROM RAL |  |  |  |  |  |  |  |  |  |  |  |
+|  | EBKG16463029 | MSMU8603054 |  |  | FIBER |  | MSC | 02-09-2026 | Royal Blue IMR |  | IDEAS | INV/2026/00347 | 42,035.00 |  | $0.285 | $11,979.98 | SEND |  |  |  |  |  |
+| 97 | EBKG16948541 | TRHU8536935 |  |  | J HABIB | AWN SHIPPING | MSC | 06-09-2026 | Ash Blue |  |  | INV/2026/00356 | 38112 |  | 0.312 | 11890.94 | SEND |  |  |  |  |  |
+|  | 6447328990 | OOLU9424162 |  |  | J HABIB | UAL | Cosco | 06-09-2026 | Light Orange |  | DIV FROM RAL |  |  |  |  |  |  |  |  |  |  |  |
+|  | EBKG17560760 | FFAU3053774 |  |  | J HABIB | AWN | MSC | 11-09-2026 | Light Orange |  | DIV FROM RAL |  |  |  |  |  |  |  |  |  |  |  |
+|  | EBKG16969119 | MSMU8233160 |  |  | J HABIB | AWN SHIPPING | MSC | 23-09-2026 |  |  |  |  |  |  |  |  |  |  | INVOICE NOT FOUND |  |  |  |
+|  |  | MSDU5873701 |  |  | J HABIB |  |  | 30-09-2026 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 6445038270 | GAOU7461047 |  |  | J HABIB | AWN | MSC | 02-10-2026 | Royal Blue IMR |  | DIV FROM RAL |  |  |  |  |  |  |  |  |  |  |  |
+|  | EBKG17188094 | MSBU5219843 |  |  |  | AWN | MSC | 05-10-2026 | Grey (A) Pre IMR |  | DIV FROM RAL |  |  |  |  |  |  | BL NOT REC |  |  |  |  |
+|  | EBKG17188094 | TIIU4469135 |  |  |  | AWN | MSC | 05-10-2026 | Grey (A) Pre IMR |  | DIV FROM RAL |  |  |  |  |  |  |  |  |  |  |  |
+|  | EBKG17188094 | FFAU5926928 |  |  |  | AWN | MSC | 05-10-2026 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
