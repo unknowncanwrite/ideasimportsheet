@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IDEAS Import Deck — container tracker</title>
+<meta name="description" content="Seven ways to read one shipping sheet: pipeline, voyages, colour catalogue, partners, money and data quality.">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235b9dff'/><text y='.9em' x='50' text-anchor='middle' font-size='62' font-family='sans-serif' font-weight='bold' fill='white'>I</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">I</div>
+      <div class="brand-txt"><b>Import Deck</b><span>IDEAS · containers</span></div>
+    </div>
+
+    <div class="nav-label">Views</div>
+    <nav id="nav"></nav>
+
+    <div class="sidebar-foot">
+      <div class="src-line"><span class="dot snap" id="srcDot"></span><span id="srcTxt">Loading…</span></div>
+      <div class="src-line" style="margin-bottom:10px">
+        <span style="opacity:.6">▤</span><a id="sheetLink" href="#" target="_blank" rel="noopener">Open source sheet ↗</a>
+      </div>
+      <button class="btn sm" id="refreshBtn" style="width:100%">⟳ Sync</button>
+      <div style="font-size:10px;color:var(--txt-3);margin-top:10px;line-height:1.5">
+        Press <b>1–7</b> to switch views, <b>/</b> to search.
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="btn sm menu-btn" id="menuBtn">☰</button>
+      <div>
+        <div class="page-title" id="pageTitle">Command Deck</div>
+        <div class="page-sub" id="pageSub"></div>
+      </div>
+      <div class="search-wrap">
+        <span class="search-ico">⌕</span>
+        <input class="search" id="search" type="search" placeholder="Search container, BL, invoice, colour…" autocomplete="off">
+      </div>
+      <span class="mono" id="count" style="font-size:11px;color:var(--txt-3);white-space:nowrap"></span>
+    </header>
+
+    <div class="filterbar" id="filterbar"></div>
+
+    <div class="view" id="view"></div>
+  </main>
+</div>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Container detail">
+  <div class="drawer-head" id="drawerHead"></div>
+  <div class="drawer-body" id="drawerBody"></div>
+</aside>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/lib.js"></script>
+<script src="assets/js/charts.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
